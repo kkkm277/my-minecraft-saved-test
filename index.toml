@@ -1,2 +1,15 @@
 hash-format = "sha256"
-files = []
+
+[[files]]
+file = "config/test.json"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "mods/lan-server-properties.pw.toml"
+hash = "384f291ad1f4c7ec54bb214331ee62c4e0221932801da414eae81ecb87e102ad"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "99d635fa857af14ad43e09f3b78dd69dea4719ff3e6e5f6cc563a1eb9fb45926"
+metafile = true

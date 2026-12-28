@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "mods": {
+    "Module-Shop-1.8.5-for-NeoForge-1.21.1.jar": {
+      "filename": "Module-Shop-1.8.5-for-NeoForge-1.21.1.jar",
+      "relPath": ".cowork/local-mods/Module-Shop-1.8.5-for-NeoForge-1.21.1.jar",
+      "name": "Module-Shop-1.8.5",
+      "description": "模块商店",
+      "author": "",
+      "version": "",
+      "side": "both",
+      "sha512": "1a96d1f2ae284d9cc9c65288ea8fb56495ad008dee47000a676a287b17f91d5abbf7ccb405a18a1695b6402830d950ad8a296c5a1dec13a1dbbc4a90a5d067e1",
+      "sha1": "31feb228d588285a8eb7479ef91e6c097890ebfa",
+      "size": 2515751,
+      "source": "local",
+      "addedAt": "2026-12-28T09:45:13.379Z"
+    }
+  }
+}
