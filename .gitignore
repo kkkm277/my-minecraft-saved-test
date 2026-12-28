@@ -1,0 +1,12 @@
+# Runtime & local launcher artifacts
+.cowork-local/
+logs/
+crash-reports/
+saves/
+screenshots/
+.DS_Store
+Thumbs.db
+*.jar
+*.jar.disabled
+*.log
+*.tmp
