@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/test.json"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash = "2f0cd25d4343a8c9c1367dedc912544ae48411ce9b6cb34b7683b290a6625884"
 
 [[files]]
 file = "mods/lan-server-properties.pw.toml"
