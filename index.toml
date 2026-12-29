@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/comforts-common.toml"
-hash = "d1ff6e8f5aa2b77d6708b9d4a566d2de96e6f1ec594139742162b1dfdf92c476"
+hash = "63feaa1844d717d49dab899aca32540dc595a4c04776c6c06e9e343194babed2"
 
 [[files]]
 file = "config/comforts-server.toml"
