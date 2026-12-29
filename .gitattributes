@@ -1,0 +1,20 @@
+# Enforce consistent LF line endings across Windows/macOS/Linux so packwiz hashes match committed bytes
+* text=auto eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.json5 text eol=lf
+*.properties text eol=lf
+*.mcmeta text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+*.cfg text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ogg binary
+*.wav binary
+*.zip binary
+*.jar binary

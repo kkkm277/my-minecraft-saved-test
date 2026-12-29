@@ -1,0 +1,12 @@
+name = "Ping in Tablist"
+filename = "Ping in Tablist-neoforge-1.21.1-1.1.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/l92I91s6/versions/Jgsz0FC1/Ping%20in%20Tablist-neoforge-1.21.1-1.1.0.jar"
+hash-format = "sha512"
+hash = "2a25f5b40e86b9882f4540b1d12e0a009aa7971623e5d129b9b495daa86b7d83521b4abbe1a88156ea6d47921bcf4a157a046193f0b6b0b70356527aa058ec07"
+
+[update.modrinth]
+mod-id = "l92I91s6"
+version = "Jgsz0FC1"

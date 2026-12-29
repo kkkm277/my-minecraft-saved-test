@@ -1,0 +1,13 @@
+name = "NewYear27"
+author = ""
+version = "0.1.0-pre.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "f7e8d6e001dfd3bcc408eb2a160ec13d33ceccdcfef016870517fb087abce1e2"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

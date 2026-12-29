@@ -1,0 +1,12 @@
+name = "CityMod:Modern life"
+filename = "citymod-0.2.12-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Rj14w51s/versions/1V8fuWV3/citymod-0.2.12-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "46f1fe8f341743cd8a409f6c5afbbfc5cc2eb1174af4ab21042a07b1dd094e7ac4201bf08b0fa848ee8bf20def01205c2b6385f5eea4100e0e6b67b36a4f8459"
+
+[update.modrinth]
+mod-id = "Rj14w51s"
+version = "1V8fuWV3"
