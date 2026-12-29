@@ -52,6 +52,11 @@ hash = "31d8ad08eade496cd9a02e276cdd7e9217fde45ef1e3d3bd0ffb374d6f85072d"
 metafile = true
 
 [[files]]
+file = "mods/camera-mod.pw.toml"
+hash = "34d24d5b55ecb6dd41ed26530e44752a906cac7d27c45faf2d40df2193465321"
+metafile = true
+
+[[files]]
 file = "mods/chipped.pw.toml"
 hash = "db745ace59fa64d787e321e973fc16dfc7d3f20a00f302f6e13d17caa9b996ea"
 metafile = true
@@ -72,6 +77,11 @@ hash = "17a5955994152bed4bdca94c4318de979b62d419822a02e866a8cbaa9282499e"
 metafile = true
 
 [[files]]
+file = "mods/configured.pw.toml"
+hash = "3f84806e2b555af610e66645431e008b28628c42b08dc0326bcd018c9ffaab0b"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "835cd54467fde0a7fd34fc275beda8c7f1b9fe5663bbf51590f42ec783353d01"
 metafile = true
@@ -79,6 +89,11 @@ metafile = true
 [[files]]
 file = "mods/coroutil.pw.toml"
 hash = "7f45295968268c9e8fa2916ec3a70465df5fe79f07757228f63c3a2d87189a87"
+metafile = true
+
+[[files]]
+file = "mods/ctm.pw.toml"
+hash = "a17fc888547c20e74e756d9d129ac35ff17551873cffb197f7d62b2770ad08d9"
 metafile = true
 
 [[files]]
@@ -104,6 +119,11 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "80de789a751a039d9884abe17868b4053edded1beebd7107b3df03598d52d1ec"
+metafile = true
+
+[[files]]
+file = "mods/framework.pw.toml"
+hash = "1a514728dc5d38bac869d95c1236936c2e7a6a52e329e2e98b72a3aa7ea901d0"
 metafile = true
 
 [[files]]
@@ -142,6 +162,11 @@ hash = "5f41d0e0754914a43ce6d55ac072e6bcd42408b94938b2bcc4af6a964d75fd06"
 metafile = true
 
 [[files]]
+file = "mods/lan-server-properties.pw.toml"
+hash = "08857df37bcc5fc2c2097ae6a3506dc7fff628ec17ce0994ec3c8e6e120f9fe3"
+metafile = true
+
+[[files]]
 file = "mods/macaws-bridges.pw.toml"
 hash = "8bccbfbe1528322171db2b2d12fdefbdc2cc5bf014d644a3b7db876512608cf5"
 metafile = true
@@ -177,6 +202,11 @@ hash = "fbbfa0e8e9130b75b28a37a5cc674854f5bae4a6965f90882b26eae203ccaf10"
 metafile = true
 
 [[files]]
+file = "mods/ore-excavation.pw.toml"
+hash = "0b0e4503bc13c667ee6ae45312859b7c847c758c942895d90d7bdfc7bbefa465"
+metafile = true
+
+[[files]]
 file = "mods/ping-in-tablist.pw.toml"
 hash = "af9b5b4100bc1ff2fd1c31c8bb216a5a4f00db5c3fe124a43f228c6fd1c6c67a"
 metafile = true
@@ -184,6 +214,11 @@ metafile = true
 [[files]]
 file = "mods/real-events.pw.toml"
 hash = "e656892fbca7f98f763b2378ea557325991b3fc71e1850352486eb8a1624f187"
+metafile = true
+
+[[files]]
+file = "mods/refurbished-furniture.pw.toml"
+hash = "5c2be9a00089c12d7bf6b0785ae33f600d7e7bd9a9c8cb29a2cd9ea1b1e5a394"
 metafile = true
 
 [[files]]

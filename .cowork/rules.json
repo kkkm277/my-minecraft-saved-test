@@ -2,7 +2,8 @@
   "schemaVersion": 1,
   "preferredLauncher": "hmcl",
   "modSources": [
-    "modrinth"
+    "modrinth",
+    "curseforge"
   ],
   "constraints": {
     "minecraft": "1.21.1",

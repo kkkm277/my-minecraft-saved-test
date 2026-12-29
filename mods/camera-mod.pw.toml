@@ -1,0 +1,12 @@
+name = "Camera Mod"
+filename = "camera-neoforge-1.21.1-1.0.21.jar"
+side = "both"
+
+[download]
+url = "https://www.curseforge.com/api/v1/mods/289310/files/6715623/download"
+hash-format = "sha512"
+hash = "a4d28b9d8ea9cbe5a6f6957b4addc1a48e0a00cff5750c4baf511dc90483d75848b5d1801c057fbe0413758f235a7067980d2d169489c60fbbc0c5335734eae6"
+
+[update.curseforge]
+project-id = "289310"
+file-id = "6715623"
