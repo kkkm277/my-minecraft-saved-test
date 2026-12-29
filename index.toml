@@ -10,7 +10,7 @@ hash = "00097d03bb5a4016c869695ecce545a38391c7089d8bd9f80cd6feccbae9738e"
 
 [[files]]
 file = "config/farmersdelight-common.toml"
-hash = "0191c442d17fdc41a626951d610fa978512af5bbc464b81bba8be4884a1eca4a"
+hash = "bd6f74b09fed44ee9ceeb830d945df0d28fffadd4c4cae51207edbe4833a36ff"
 
 [[files]]
 file = "config/oreexcavation-common.toml"
