@@ -1,0 +1,12 @@
+name = "Chinese-style school and home: Unofficial version"
+filename = "school-2.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/q0H2SzoC/versions/Jr2rq9yV/school-2.0.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "af8ebed8ef2ff2315a5a4efc5d933151a536718b9fadd5aa3a2c01eb09ac9cc26832fb7160a99f9062789703ca17c795313c1381e66260dca0935b3886057cbd"
+
+[update.modrinth]
+mod-id = "q0H2SzoC"
+version = "Jr2rq9yV"

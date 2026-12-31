@@ -1,0 +1,12 @@
+name = "Configured"
+filename = "configured-neoforge-1.21.1-2.6.3.jar"
+side = "both"
+
+[download]
+url = "https://www.curseforge.com/api/v1/mods/457570/files/7276577/download"
+hash-format = "sha512"
+hash = "1e5037fc7aa998d372ee22868f422e78f375a199307114493bc0a3cbd198e3c171c3d086f4f4bd063763cb35304f72f0d72867f2cd28ec83e8e27b55c8dea203"
+
+[update.curseforge]
+project-id = "457570"
+file-id = "7276577"

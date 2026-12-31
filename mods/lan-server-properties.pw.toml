@@ -1,0 +1,12 @@
+name = "Lan Server Properties"
+filename = "lanserverproperties-1.13.2-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://www.curseforge.com/api/v1/mods/387365/files/5891138/download"
+hash-format = "sha512"
+hash = "ff85e99ec9e73f02d3d1ff21536c8b5cbd3b9756d5732f1146fd306b4e43d49bebf3a11aeba8853ca4cdcba186ed85deda12d7a4c7a9ffcd26de2312a8d5e35c"
+
+[update.curseforge]
+project-id = "387365"
+file-id = "5891138"

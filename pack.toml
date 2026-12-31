@@ -1,12 +1,12 @@
-name = "FourTrial"
+name = "NewYear27 Arcade Trial"
 author = ""
-version = "1.0.0-test.2"
+version = "0.1.0-arcade.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "cde92f386b301314fba3a68c5e096b3da45dcdaf7aab63fc10eecc5299402c92"
+hash = "454b524919e02e1f58033779ca1e494541d0a06914cc44dcfbbd0a17951338f4"
 
 [versions]
 minecraft = "1.21.1"

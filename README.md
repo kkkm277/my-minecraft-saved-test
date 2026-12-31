@@ -1,18 +1,35 @@
-# FourTrial 双人测试版
+# NewYear27 Arcade Trial · 1.21.1 / NeoForge 21.1.268
 
-两位玩家都使用 Java 21，在 HMCL 新建独立实例 1.21.1-NeoForge-FourTrial，安装 Minecraft 1.21.1 和 NeoForge 21.1.268，开启版本隔离。下载并解压 arcade-test 分支。
+仅供已有实例在隔离目录验证。基于 main 78d2283，按 24To25 保存环境锁定 52 个启用模组的下载引用。Ping in Tablist 保留清单并从安装索引排除。使用已有实例时确认它处于禁用状态。保留本地 Fireworks，核对下方 SHA-512。Java 21，开启版本隔离。
 
-在实例目录的 mods 中放入以下三个文件。Packwiz 的 pack.toml 和 index.toml 仅管理模组，使用 Packwiz 安装模组的玩家可跳过手动下载。
+主持人先备份世界，在独立副本的 `saves/24To25/datapacks` 中放入 `test-world` 的全部九份 ZIP，并用 `test-world/SHA256SUMS` 校验。原始 `24To25` 世界、玩家数据、第三方 JAR 与未授权媒体均不在本仓库托管，由主持人本地提供。首次进入执行 `/datapack list enabled`，确认九个 `file/` 项均已启用。遇到缺失注册或安全模式提示时退出并检查版本。第二位玩家也需相同版本和模组。
 
-- [automobility-0.5.0.h+1.21.1-neoforge.jar](https://cdn.modrinth.com/data/rqIsPf9F/versions/PHugwn1A/automobility-0.5.0.h%2B1.21.1-neoforge.jar)
-- [camera-neoforge-1.21.1-1.0.22.jar](https://cdn.modrinth.com/data/oiuNWinn/versions/VKavoCru/camera-neoforge-1.21.1-1.0.22.jar)
-- [immersive_aircraft-neoforge-1.8.0+1.21.1.jar](https://cdn.modrinth.com/data/x3HZvrj6/versions/UAcoOTV0/immersive_aircraft-neoforge-1.8.0%2B1.21.1.jar)
+## 九款数据包清单
 
-## 主持人建图
+全部九包均为 `pack_format = 48`（Minecraft 1.21.1），静态核对无文件、命名空间和计分板目标冲突，并在隔离 NeoForge 21.1.268 服务端（43 个主包服务端模组 + `cityreset`）中共同启用并通过 `#minecraft:tick` 加载验证。真人双人/多人玩法仍待实测。
 
-单人游戏 → 创建新的世界，命名 FourTrial，创造模式，允许命令，世界类型选超平坦，使用默认草地预设。创建前在数据包页面打开文件夹，复制 test-world 下四个 ZIP，保持压缩，返回并将四包移入已启用列表，再创建世界。可用 PowerShell 在 test-world 内运行 Get-FileHash *.zip 与 SHA256SUMS 对照。
+| 数据包 | 命名空间 | 计分板目标数 | 说明 |
+| --- | --- | --- | --- |
+| `rc_core_datapack.zip` | `rc_core` | 30 | 红石稳定核 |
+| `dig-race-1.21.1.zip` | `digrace` | 7 | 向下挖掘 |
+| `kartal-rally-1.1.zip` | `kartal` | 10 | 城市卡丁车 |
+| `ia_rally_datapack-1.21.1-v1.0.0.zip` | `ia_rally` | 10 | 飞行器拉力 |
+| `photo-hunt-dp-1.21.1.zip` | `photohunt` | 7 | 摄影寻宝（真人拍照与计时待测） |
+| `secret_life_1.21.1_neoforge.zip` | `secret_life` | 19 | 秘密任务（`keeper/spawn` 已修复，真人交互待测） |
+| `ca_arena_datapack.zip` | `ca_arena` | 52 | 混沌竞技场（真人玩法待测） |
+| `lt_tavern_datapack.zip` | `lt_tavern` | 50 | 骗子酒馆（真人玩法待测） |
+| `hc_core_datapack-1.21.1.zip` | `hc_core` | 64 | 饥饿核心（真人玩法待测） |
 
-进入后执行 /datapack list enabled，确认四个 file 项。退出并备份 saves/FourTrial，再进入并在可信局域网开放世界，允许命令。第二人使用同版客户端加入。两人清空背包，逐项开局。
+## 城区小样复位工具源码
+
+`tools/cityreset/City.java` 与 `tools/cityreset/README.md` 为自制小样复位工具源码和主持交接说明，不含第三方 JAR 或存档数据。工具仅限固定范围 `minecraft:overworld` `X 2..3、Y 76..79、Z 181..188`（16 格白色混凝土 + 48 格空气，邻近 Z 176 电梯），不能代表整座城区保护，仍需配合冒险模式与人工守门。
+
+另需本机保留 Kyubion Studios 的 Fireworks（包内标注 CC-BY-NC-4.0，项目 https://modrinth.com/project/yFGB1mRk ）。旧版本已不在公开版本列表中，未托管或重分发。不要用新版代替。此快照不支持从空目录还原全部游戏内容。
+
+kyb-fireworks-1.1.0.21.1.jar SHA-512 A75C587C9BBAA3862310A639C451A6F7A59E65BB91E3B6CD342680A7F50322AA64F61BA1ADB47527BB0AC61BB0841395D76245A25D21BC28BC8A0F9E507A3F92
+
+
+## 四项测试参考（独立练习场）
 
 ## 红石稳定核
 

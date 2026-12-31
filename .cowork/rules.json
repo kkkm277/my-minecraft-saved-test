@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "preferredLauncher": "hmcl",
+  "modSources": [
+    "modrinth",
+    "curseforge"
+  ],
+  "constraints": {
+    "minecraft": "1.21.1",
+    "loader": "neoforge",
+    "loaderVersion": "21.1.268"
+  },
+  "checks": {
+    "requireDependencies": true,
+    "forbidDuplicateModIds": true,
+    "validateConfigSyntax": true,
+    "validateDatapackMeta": true
+  },
+  "blockedProjects": []
+}
