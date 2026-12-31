@@ -1,12 +1,12 @@
 name = "NewYear27 Arcade Trial"
 author = ""
-version = "0.1.0-arcade.2"
+version = "0.1.0-arcade.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "aae3a67b6a65e8e587a3e2a08891bf08cb5fcb78006ff31449471a1cb650e059"
+hash = "99fec7cf491996d9bac4ed5be572f6f86bf6538e4227b2ab92e00e942817c4fd"
 
 [versions]
 minecraft = "1.21.1"

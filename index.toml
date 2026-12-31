@@ -71,6 +71,10 @@ hash = "b0625416d3483571a20042abecf690dbd5715cae6a54616640f30117b0767bdd"
 metafile = true
 
 [[files]]
+file = "mods/cityreset.jar"
+hash = "d007859dc7da06067fbaafa1123d68ff7d5dbcc404637957fc1589ef1e9a33c4"
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "2f169a1d86d20c0d60d8ff9794372cf695783b1608f20266fc56d4cf37132474"
 metafile = true

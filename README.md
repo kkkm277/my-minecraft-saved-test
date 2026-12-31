@@ -40,7 +40,9 @@
 
 ## 城区小样复位工具源码
 
-`tools/cityreset/City.java` 与 `tools/cityreset/README.md` 为自制小样复位工具源码和主持交接说明，不含第三方 JAR 或存档数据。工具仅限固定范围 `minecraft:overworld` `X 2..3、Y 76..79、Z 181..188`（16 格白色混凝土 + 48 格空气，邻近 Z 176 电梯），不能代表整座城区保护，仍需配合冒险模式与人工守门。
+`mods/cityreset.jar`（5,981 字节，SHA-256 `d007859dc7da06067fbaafa1123d68ff7d5dbcc404637957fc1589ef1e9a33c4`）为本项目自制原创 NeoForge 21.1.268 小样复位工具，不含任何游戏或第三方代码与素材，已纳入 Packwiz 索引作为可安装文件。对应源码与主持交接说明位于 `tools/cityreset/City.java` 与 `tools/cityreset/README.md`。
+
+使用限制：工具仅限固定范围 `minecraft:overworld` `X 2..3、Y 76..79、Z 181..188`（16 格白色混凝土 + 48 格空气，邻近 Z 176 电梯），不能代表整座城区保护。主持人须先确认无实体/容器并按 `tools/cityreset/README.md` 现场执行，配合冒险模式与人工守门。管理器 `arcade_manager` 绝不自动调用 `/cityreset`。
 
 另需本机保留 Kyubion Studios 的 Fireworks（包内标注 CC-BY-NC-4.0，项目 https://modrinth.com/project/yFGB1mRk ）。旧版本已不在公开版本列表中，未托管或重分发。不要用新版代替。此快照不支持从空目录还原全部游戏内容。
 

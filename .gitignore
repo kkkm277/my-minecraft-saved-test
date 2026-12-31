@@ -7,6 +7,7 @@ screenshots/
 .DS_Store
 Thumbs.db
 *.jar
+!mods/cityreset.jar
 *.jar.disabled
 *.log
 *.tmp
