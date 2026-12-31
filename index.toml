@@ -9,6 +9,10 @@ file = "config/comforts-server.toml"
 hash = "9b0c69ea0bb05c9649082afda2c047f95fa01e159dc86cb2102f586180c85d41"
 
 [[files]]
+file = "config/fallen.json"
+hash = "56f78bdd249ae2a8b518789817eb178eedb3a4322a3f0407be0ec5272aea1549"
+
+[[files]]
 file = "config/farmersdelight-common.toml"
 hash = "124a9d6b09323a41b472e3894c55eeacddee6eaa63e2a0492b9dfda03055261d"
 
@@ -154,6 +158,11 @@ metafile = true
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "8d94ab3c2ba4775f02329fb72f7db01d45cfb48796ee7463cdb8b774b8ab65cf"
+metafile = true
+
+[[files]]
+file = "mods/jujutsu-kaisen-fallen.pw.toml"
+hash = "2086d2a0c631307924031a7dfe45992b7b242491d66ceb10f17dcbd1a9061a32"
 metafile = true
 
 [[files]]

@@ -1,0 +1,12 @@
+name = "Jujutsu Kaisen: Fallen"
+filename = "jujutsu-kaisen-fallen-neoforge-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://www.curseforge.com/api/v1/mods/1867042/files/10567986/download"
+hash-format = "sha512"
+hash = "c49ecb364c1b68c0703553fc5710baf6fed503ef78d662abef7410370a6fd78f9fd60ff35148ee4f9495a6997138b0aa0f230729ed77a13e19029e0943cb81cc"
+
+[update.curseforge]
+project-id = "1867042"
+file-id = "10567986"

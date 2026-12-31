@@ -1,12 +1,21 @@
 # NewYear27 Arcade Trial · 1.21.1 / NeoForge 21.1.268
 
-仅供已有实例在隔离目录验证。基于 main 78d2283，按 24To25 保存环境锁定 52 个启用模组的下载引用。Ping in Tablist 保留清单并从安装索引排除。使用已有实例时确认它处于禁用状态。保留本地 Fireworks，核对下方 SHA-512。Java 21，开启版本隔离。
+仅供已有实例在隔离目录验证。基于 main 78d2283，按 24To25 保存环境锁定 52 个启用模组下载引用，并新增 Jujutsu Kaisen: Fallen 1.1.0（共 53 个启用引用，外加本地 Fireworks）。Ping in Tablist 保留清单并从安装索引排除。使用已有实例时确认它处于禁用状态。保留本地 Fireworks，核对下方 SHA-512。Java 21，开启版本隔离。
+
+## 新增模组：Jujutsu Kaisen: Fallen 1.1.0
+
+- 官方页面：`https://www.curseforge.com/minecraft/mc-mods/jujutsu-kaisen-fallen/files/10567986`（Project ID `1867042`，File ID `10567986`，许可 `All rights reserved`，客户端与服务端均需安装）。
+- 本仓库不托管第三方 JAR。请从官方 CurseForge 链接下载 `jujutsu-kaisen-fallen-neoforge-1.1.0.jar`（9,018,295 字节）并放入实例 `mods/`。
+- SHA-256：`bd1f8ae80d4742934a957cd697676ee4c7091b6818bd87d2ad4197564952011d`
+- SHA-512：`c49ecb364c1b68c0703553fc5710baf6fed503ef78d662abef7410370a6fd78f9fd60ff35148ee4f9495a6997138b0aa0f230729ed77a13e19029e0943cb81cc`
+- 依赖：Minecraft `1.21.1`、NeoForge `>= 21.1.72`（无其他前置模组）。
+- 附带配置 `config/fallen.json`：`terrainDamage` 设为 `false`、`noUnstable` 为 `false`、`cooldownMultiplier` 为 `1.0`，已在隔离专服加载并确认持久化。该开关可抑制技能常规地形破坏，但不能保证整座城市绝对安全，仍需配合冒险模式、人工守门和离线备份。
 
 主持人先备份世界，在独立副本的 `saves/24To25/datapacks` 中放入 `test-world` 的全部十份 ZIP，并用 `test-world/SHA256SUMS` 校验。原始 `24To25` 世界、玩家数据、第三方 JAR 与未授权媒体均不在本仓库托管，由主持人本地提供。首次进入执行 `/datapack list enabled`，确认十个 `file/` 项均已启用。遇到缺失注册或安全模式提示时退出并检查版本。第二位玩家也需相同版本和模组。
 
 ## 十款数据包清单（含统一管理器）
 
-全部十包均为 `pack_format = 48`（Minecraft 1.21.1），静态核对无文件、命名空间和计分板目标冲突，并在隔离 NeoForge 21.1.268 服务端（43 个主包服务端模组 + `cityreset`）中共同启用并通过 `#minecraft:tick` 加载验证。真人双人/多人玩法仍待实测。
+全部十包均为 `pack_format = 48`（Minecraft 1.21.1），静态核对无文件、命名空间和计分板目标冲突，并在隔离 NeoForge 21.1.268 服务端（43 个主包服务端模组 + `cityreset` + Fallen 1.1.0，共 45 JAR）中共同启用并通过 `#minecraft:tick` 加载验证。真人双人/多人玩法仍待实测。
 
 | 数据包 | 命名空间 | 计分板目标数 | 说明 |
 | --- | --- | --- | --- |
