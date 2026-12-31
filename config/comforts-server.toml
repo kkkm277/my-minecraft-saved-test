@@ -1,3 +1,4 @@
+# NewYear27 team release 0.1.0-pre.2
 #If enabled, players automatically attempt to use sleeping bags when placed.
 autoUse = true
 #If enabled, players cannot sleep again for a period of time after sleeping.

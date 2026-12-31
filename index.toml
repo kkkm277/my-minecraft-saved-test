@@ -6,7 +6,7 @@ hash = "d1ff6e8f5aa2b77d6708b9d4a566d2de96e6f1ec594139742162b1dfdf92c476"
 
 [[files]]
 file = "config/comforts-server.toml"
-hash = "00097d03bb5a4016c869695ecce545a38391c7089d8bd9f80cd6feccbae9738e"
+hash = "9b0c69ea0bb05c9649082afda2c047f95fa01e159dc86cb2102f586180c85d41"
 
 [[files]]
 file = "config/farmersdelight-common.toml"
