@@ -2,14 +2,15 @@
 
 仅供已有实例在隔离目录验证。基于 main 78d2283，按 24To25 保存环境锁定 52 个启用模组的下载引用。Ping in Tablist 保留清单并从安装索引排除。使用已有实例时确认它处于禁用状态。保留本地 Fireworks，核对下方 SHA-512。Java 21，开启版本隔离。
 
-主持人先备份世界，在独立副本的 `saves/24To25/datapacks` 中放入 `test-world` 的全部九份 ZIP，并用 `test-world/SHA256SUMS` 校验。原始 `24To25` 世界、玩家数据、第三方 JAR 与未授权媒体均不在本仓库托管，由主持人本地提供。首次进入执行 `/datapack list enabled`，确认九个 `file/` 项均已启用。遇到缺失注册或安全模式提示时退出并检查版本。第二位玩家也需相同版本和模组。
+主持人先备份世界，在独立副本的 `saves/24To25/datapacks` 中放入 `test-world` 的全部十份 ZIP，并用 `test-world/SHA256SUMS` 校验。原始 `24To25` 世界、玩家数据、第三方 JAR 与未授权媒体均不在本仓库托管，由主持人本地提供。首次进入执行 `/datapack list enabled`，确认十个 `file/` 项均已启用。遇到缺失注册或安全模式提示时退出并检查版本。第二位玩家也需相同版本和模组。
 
-## 九款数据包清单
+## 十款数据包清单（含统一管理器）
 
-全部九包均为 `pack_format = 48`（Minecraft 1.21.1），静态核对无文件、命名空间和计分板目标冲突，并在隔离 NeoForge 21.1.268 服务端（43 个主包服务端模组 + `cityreset`）中共同启用并通过 `#minecraft:tick` 加载验证。真人双人/多人玩法仍待实测。
+全部十包均为 `pack_format = 48`（Minecraft 1.21.1），静态核对无文件、命名空间和计分板目标冲突，并在隔离 NeoForge 21.1.268 服务端（43 个主包服务端模组 + `cityreset`）中共同启用并通过 `#minecraft:tick` 加载验证。真人双人/多人玩法仍待实测。
 
 | 数据包 | 命名空间 | 计分板目标数 | 说明 |
 | --- | --- | --- | --- |
+| `arcade_manager_datapack-1.21.1.zip` | `arcade_manager` | 7 | 统一小游戏管理器（主持菜单与玩家入口，不自动建场、不调用 `cityreset`） |
 | `rc_core_datapack.zip` | `rc_core` | 30 | 红石稳定核 |
 | `dig-race-1.21.1.zip` | `digrace` | 7 | 向下挖掘 |
 | `kartal-rally-1.1.zip` | `kartal` | 10 | 城市卡丁车 |
@@ -19,6 +20,14 @@
 | `ca_arena_datapack.zip` | `ca_arena` | 52 | 混沌竞技场（真人玩法待测） |
 | `lt_tavern_datapack.zip` | `lt_tavern` | 50 | 骗子酒馆（真人玩法待测） |
 | `hc_core_datapack-1.21.1.zip` | `hc_core` | 64 | 饥饿核心（真人玩法待测） |
+
+## 统一管理器使用方法
+
+详见 `tools/arcade-manager/README.md` 与 `tools/arcade-manager/VALIDATION_REPORT.md`。
+
+- 主持人（OP 2+）执行 `/function arcade_manager:host/init_host` 获取 `am_host` 标签，再执行 `/function arcade_manager:host/menu` 打开中文总控面板（含 `select/<key>`、`open`、`start`、`stop`、`reset`、`confirm_idle`、`status`、`city_notice`）。
+- 普通玩家无需 OP，使用 `/trigger am_menu` 打开菜单，通过 `/trigger am_join`、`/trigger am_leave`、`/trigger am_status` 报名、退出和查看状态。
+- 管理器与 `cityreset` 完全解耦，不会自动调用 `/cityreset`，也不会在未配置或无人报名时强行开局。
 
 ## 城区小样复位工具源码
 
