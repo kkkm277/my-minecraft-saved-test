@@ -1,12 +1,12 @@
-name = "Camera Mod"
-filename = "camera-neoforge-1.21.1-1.0.21.jar"
+name = "camera-mod"
+filename = "camera-neoforge-1.21.1-1.0.22.jar"
 side = "both"
 
 [download]
-url = "https://www.curseforge.com/api/v1/mods/289310/files/6715623/download"
+url = "https://cdn.modrinth.com/data/oiuNWinn/versions/VKavoCru/camera-neoforge-1.21.1-1.0.22.jar"
 hash-format = "sha512"
-hash = "a4d28b9d8ea9cbe5a6f6957b4addc1a48e0a00cff5750c4baf511dc90483d75848b5d1801c057fbe0413758f235a7067980d2d169489c60fbbc0c5335734eae6"
+hash = "175cc452b1bd255c593983dd2745ad425d7819a2008d693e7691e8a58ac99525cd7ca21640b7406de968833f87b5d658a724c8890137422569818c51fd213c3b"
 
-[update.curseforge]
-project-id = "289310"
-file-id = "6715623"
+[update.modrinth]
+mod-id = "oiuNWinn"
+version = "VKavoCru"
